@@ -1,7 +1,7 @@
 {
   // دعوة عقد قران محمد وإسراء — ملفات خاصة فيها، ما لها علاقة بأي دعوة ثانية.
   // The name must match the project name in Cloudflare.
-  "name": "mohammad-esraa",
+  "name": "mohammed-esraa",
   "compatibility_date": "2025-09-01",
   "workers_dev": true,
   "assets": {
