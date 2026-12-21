@@ -1689,8 +1689,9 @@ const autoScroll = (() => {
    COUNTDOWN
 ========================================= */
 
-// Kuwait local time: Saturday 2 January 2027, 7:00 in the evening.
-const targetDate = new Date("2027-01-02T19:00:00+03:00").getTime();
+// Kuwait local time: the countdown ends on Saturday 2 January 2027 at 6:00 in the evening
+// (not at midnight: the evening of that day is the occasion itself).
+const targetDate = new Date("2027-01-02T18:00:00+03:00").getTime();
 
 function updateCountdown() {
     const remaining = Math.max(0, targetDate - Date.now());
@@ -1706,11 +1707,11 @@ setInterval(updateCountdown, 1000);
 
 /* =========================================
    THE DAY ITSELF, AND AFTER IT (Kuwait time)
-   before 2 Jan: the countdown
-   2 Jan:        «اليوم موعدنا»
+   until 2 Jan, 6 pm: the countdown
+   2 Jan from 6 pm: «اليوم موعدنا» (as on the Latifa & Jarrah invitation)
    from the morning of 3 Jan: «شكراً لحضوركم»
 ========================================= */
-const DAY_START = new Date("2027-01-02T00:00:00+03:00").getTime();
+const DAY_START = new Date("2027-01-02T18:00:00+03:00").getTime();
 const AFTER_START = new Date("2027-01-03T05:00:00+03:00").getTime();
 let currentStage = "";
 
