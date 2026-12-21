@@ -29,7 +29,8 @@
 @font-face { font-family: "Noto Sans Arabic"; src: url("f/sans.woff") format("woff"); font-weight: 100 900; font-display: swap; }
 </style>
 
-<link rel="preload" as="image" href="opening.jpg">
+<link rel="preload" as="image" href="fl-tl.jpg">
+<link rel="preload" as="image" href="fl-br.jpg">
 <link rel="preload" as="image" href="env-front.webp">
 <link rel="preload" as="image" href="env-flap.webp">
 <link rel="preload" as="image" href="record.webp">
@@ -130,11 +131,13 @@ body.started .bg-open { opacity: 0; }
 /* after opening: the same flowers, smaller, in the four corners */
 .page-flowers { position: fixed; inset: 0; z-index: -2; pointer-events: none; opacity: 0; transition: opacity 1.6s ease .5s; }
 body.started .page-flowers { opacity: 1; }
+.page-flowers { opacity: 1; transition: none; }
+.bg-open { display: none; }
 .page-flowers i { position: absolute; width: min(40vw, 240px); background-repeat: no-repeat; background-size: 100% 100%; }
-.pf-tl { left: 0; top: 0; aspect-ratio: 560 / 760; background-image: url("fl-tl.jpg"); -webkit-mask: radial-gradient(135% 125% at 0 0, #000 58%, transparent 80%); mask: radial-gradient(135% 125% at 0 0, #000 58%, transparent 80%); }
-.pf-tr { right: 0; top: 0; aspect-ratio: 560 / 720; background-image: url("fl-tr.jpg"); -webkit-mask: radial-gradient(135% 125% at 100% 0, #000 58%, transparent 80%); mask: radial-gradient(135% 125% at 100% 0, #000 58%, transparent 80%); }
-.pf-bl { left: 0; bottom: 0; aspect-ratio: 560 / 780; background-image: url("fl-bl.jpg"); -webkit-mask: radial-gradient(135% 125% at 0 100%, #000 58%, transparent 80%); mask: radial-gradient(135% 125% at 0 100%, #000 58%, transparent 80%); }
-.pf-br { right: 0; bottom: 0; aspect-ratio: 560 / 800; background-image: url("fl-br.jpg"); -webkit-mask: radial-gradient(135% 125% at 100% 100%, #000 58%, transparent 80%); mask: radial-gradient(135% 125% at 100% 100%, #000 58%, transparent 80%); }
+.pf-tl { left: 0; top: 0; aspect-ratio: 560 / 760; background-image: url("fl-tl.jpg"); -webkit-mask: radial-gradient(135% 125% at 0 0, #000 54%, transparent 74%); mask: radial-gradient(135% 125% at 0 0, #000 54%, transparent 74%); }
+.pf-tr { right: 0; top: 0; aspect-ratio: 560 / 720; background-image: url("fl-tr.jpg"); -webkit-mask: radial-gradient(135% 125% at 100% 0, #000 54%, transparent 74%); mask: radial-gradient(135% 125% at 100% 0, #000 54%, transparent 74%); }
+.pf-bl { left: 0; bottom: 0; aspect-ratio: 560 / 780; background-image: url("fl-bl.jpg"); -webkit-mask: radial-gradient(135% 125% at 0 100%, #000 54%, transparent 74%); mask: radial-gradient(135% 125% at 0 100%, #000 54%, transparent 74%); }
+.pf-br { right: 0; bottom: 0; aspect-ratio: 560 / 800; background-image: url("fl-br.jpg"); -webkit-mask: radial-gradient(135% 125% at 100% 100%, #000 54%, transparent 74%); mask: radial-gradient(135% 125% at 100% 100%, #000 54%, transparent 74%); }
 
 
 
